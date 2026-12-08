@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/profile-banner.gif" alt="Halo, GitHub! @riocandracdr, Full-stack Developer" width="900"></p>
+
 <h1 align="center">👋 Halo, saya @riocandracdr</h1>
 
 <p align="center"><strong>Full-stack Developer</strong></p>
